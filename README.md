@@ -94,8 +94,7 @@ User Question → Embedding → Vector Search → Retrieve Chunks → Build Prom
 
 Below is a sample interaction with the chatbot:
 
-![Chatbot Output](C:/Users/prsnn/Downloads/Task3.png)
-
+![Chatbot Output](assets/Task3.png)
 ### Sample Questions and Answers:
 
 ```
