@@ -150,16 +150,6 @@ Bot: Static
 - Implement OCR for scanned documents
 - Support for charts and graphs extraction
 
-### 3. Advanced Features
-- Implement citation highlighting (show which part of PDF the answer came from)
-- Add confidence scores for answers
-- Support for follow-up questions
-
-### 4. Deployment
-- Create a REST API for integration with other applications
-- Deploy as a Docker container
-- Build a Chrome extension for web PDF reading
-
 ## Dependencies
 
 - `torch` - PyTorch for model inference
